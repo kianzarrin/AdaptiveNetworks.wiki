@@ -4,7 +4,10 @@
 
 # Compatibility
 
-the plan is to make it compatible with all other mods. so far I know of no incompatibilities. if you are using the Network Dump Tool, then you should use this mod in the vanilla mod. but there are plans to adapt NDT for adaptive roads.
+the plan is to make it compatible with all other mods. so far I know of no incompatibilities. 
+roads designed by Adaptive Roads mod can be loaded without Adaptive Roads mod.
+
+# Summary
 
 AR (Adaptive Roads) mod does 2 things 
 - Add extension flags/fields on the top of the current flags for more 
