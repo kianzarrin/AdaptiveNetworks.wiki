@@ -2,11 +2,6 @@
 - Harmony
 - TMPE
 
-# Compatibility
-
-the plan is to make it compatible with all other mods. so far I know of no incompatibilities. 
-roads designed by Adaptive Roads mod can be loaded without Adaptive Roads mod.
-
 # Summary
 
 AR (Adaptive Roads) mod does 2 things 
