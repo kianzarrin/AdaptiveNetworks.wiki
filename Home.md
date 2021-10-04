@@ -6,8 +6,9 @@
 # Summary
 
 AR (Adaptive Roads) mod does 2 things 
-- Add extension flags/fields on the top of the current flags for more 
 - Improve Road asset editor UI to make it easier to design roads.
+- Add extension flags/fields on the top of the current flags for more (optional)
+
 
 # Application summary
 
