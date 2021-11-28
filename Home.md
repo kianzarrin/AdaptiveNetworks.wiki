@@ -25,6 +25,10 @@ Here I explain a short summary of the things this mod can do. follow the links t
     - Custom Connect groups: useful for medians or custom tracks.
     - Quay roads
     - and more ...
+# AR logo to put on roads:
+
+https://github.com/kianzarrin/AdaptiveRoads/blob/master/AdaptiveRoads/Resources/AdaptiveRoads_1000x480_overlay.png
+![AR LOGO](https://github.com/kianzarrin/AdaptiveRoads/blob/master/AdaptiveRoads/Resources/AdaptiveRoads_1000x480_overlay.png)
 
 # Add extension flags/properties
 
