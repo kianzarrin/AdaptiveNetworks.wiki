@@ -27,8 +27,7 @@ Here I explain a short summary of the things this mod can do. follow the links t
     - and more ...
 # AR logo to put on roads:
 
-https://github.com/kianzarrin/AdaptiveRoads/blob/master/AdaptiveRoads/Resources/AdaptiveRoads_1000x480_overlay.png
-![AR LOGO](https://github.com/kianzarrin/AdaptiveRoads/blob/master/AdaptiveRoads/Resources/AdaptiveRoads_1000x480_overlay.png)
+![AR LOGO](https://github.com/kianzarrin/AdaptiveNetworks/raw/master/AdaptiveRoads/Resources/Overlay.png)
 
 # Add extension flags/properties
 
